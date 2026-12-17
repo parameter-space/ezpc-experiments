@@ -1,0 +1,7 @@
+{
+  "data": "data",
+  "out": "results",
+  "device": "cuda",
+  "workers": 0,
+  "threads": 2
+}

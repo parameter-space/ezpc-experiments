@@ -1,0 +1,9 @@
+# Preserve frozen configuration bytes on both Windows and Linux.
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.gz binary
+engines/E01_E02_E07/config/** -text
+engines/E01_E02_E07/config/concepts.csv text eol=lf
+engines/E01_E02_E07/config/runtime.* text eol=lf
+engines/E01_E02_E07/third_party/CLIP/** -text

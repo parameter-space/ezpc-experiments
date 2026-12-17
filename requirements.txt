@@ -1,0 +1,14 @@
+# Python 3.11. Install the torch/torchvision pair for your CUDA version first.
+# CLIP is shipped in engines/E01_E02_E07/third_party and loaded by run.py.
+torch==2.7.1
+torchvision==0.22.1
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+Pillow==11.2.1
+matplotlib==3.10.3
+pandas==2.2.3
+ftfy==6.3.1
+regex==2024.11.6
+tqdm==4.67.1
+packaging==25.0

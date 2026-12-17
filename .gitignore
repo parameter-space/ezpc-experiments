@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.DS_Store
+# run-specific files and outputs
+**/config/runtime.json
+**/config/runtime.env
+outputs/
+results/
+/data/
+/.local/
+/config.json
+.venv/
+.env
+*.pt
+*.pth
+*.npz
+*.npy
+*.tgz
+*.zip
+.pytest_cache/
