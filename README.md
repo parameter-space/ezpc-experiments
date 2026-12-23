@@ -5,6 +5,13 @@ We ask whether the phrases that explain a species prediction fit the particular 
 For the main comparison, see [E03](experiments/E03/README.md). It keeps the displayed phrases fixed
 and tests them against different images.
 
+## Paper (preliminary version)
+
+[Do EZPC Concept Explanations Reflect Image-Specific Features? (PDF)](paper/ezpc-image-specific-explanations-preliminary.pdf)
+
+> **This is a temporary version of the paper, dated December 2026.** It has not been peer reviewed or formally
+> published. The text, figures and numbers may change, and this file will be replaced when a newer version is ready.
+
 ## One computer, one command
 
 Use Python 3.11 and a single CUDA-capable GPU for a full run. The launcher is Python only.
@@ -43,7 +50,7 @@ Avoid mixing a partially completed run with new settings.
 
 ## Experiments
 
-The IDs below follow the final report. Each folder contains a short reading guide and a Python entry point used by
+The IDs below follow the [preliminary paper](#paper-preliminary-version). Each folder contains a short reading guide and a Python entry point used by
 `run.py`. Raw scores, logs and tables stay in the output directory.
 
 | ID | Question | First result to read under `results/` |
